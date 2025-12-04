@@ -1,4 +1,4 @@
-# ML_Project_HYU
+# ML-HYU-CC-Fraud-Detection
 # Credit Card Fraud Detection: Autoencoder vs XGBoost
 
 This project focuses on detecting fraudulent credit card transactions using two distinct machine learning approaches: Autoencoders for unsupervised anomaly detection and XGBoost for supervised classification.
